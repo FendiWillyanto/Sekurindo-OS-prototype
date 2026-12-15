@@ -1,0 +1,12 @@
+:root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, sans-serif; background: #172640; }
+* { box-sizing: border-box; }
+html, body, #root { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+.app-frame { position: relative; width: 100%; height: 100%; background: #172640; }
+.prototype { display: block; width: 100%; height: 100%; border: 0; opacity: 0; transition: opacity .2s ease; background: #172640; }
+.prototype.visible { opacity: 1; }
+.loading, .error { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 12px; color: #e7eef9; }
+.error { padding: 24px; color: #ffd5d5; }
+.error p { margin: 6px 0 0; color: #c6d2e4; }
+.spin { animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
